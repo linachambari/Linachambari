@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Lina 👋
 
-<!--
-**linachambari/Linachambari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year **Computer Science** student at Nanjing University of Information Science and Technology (NUIST).
 
-Here are some ideas to get you started:
+### 🌱 Currently learning
+Python, machine learning and computer vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools I've used
+MySQL · SQL · Python · Git/GitHub
+
+### 📌 Featured project
+[International Student Services Database](https://github.com/linachambari/intl-student-services-db):
+a MySQL database with an ER design, a trigger, a stored procedure,
+performance tests and a Python interface.
